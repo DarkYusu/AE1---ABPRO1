@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Ejercicio</string>
+    <string name="descripcion">Descripción</string>
+    <string name="titulo">Título</string>
+    <string name="guardar">Guardar</string>
+    <string name="listar">Listar</string>
+    <string name="imprimir">Imprimir</string>
+    <string name="ultimo_registro">Ultimo Registro</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="fecha">Fecha</string>
+    <string name="ingrese_fecha">Ingrese Fecha</string>
+</resources>
