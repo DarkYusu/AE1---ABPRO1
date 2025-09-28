@@ -1,13 +1,13 @@
 package com.example.ejercicio;
 
+import java.io.Serializable;
 import java.util.Date;
 
-public class Evento {
+public class Evento implements Serializable {
     private int id;
     private String titulo;
     private Date fecha;
     private String descripcion;
-
 
     public Evento(int id, String titulo, Date fecha, String descripcion) {
         this.id = id;
@@ -32,7 +32,6 @@ public class Evento {
         return id;
     }
 
-
     @Override
     public String toString() {
         return "Evento{" + "id='" + id + '\'' +
@@ -41,6 +40,4 @@ public class Evento {
                 ", descripcion='" + descripcion + '\'' +
                 '}';
     }
-
 }
-
