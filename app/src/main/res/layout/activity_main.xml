@@ -16,7 +16,8 @@
         android:orientation="horizontal"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/titulo">
 
         <Button
             android:id="@+id/botonOrdenarPorFecha"
@@ -48,7 +49,8 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/layoutButtons" />
+        app:layout_constraintTop_toBottomOf="@+id/layoutButtons"
+        app:layout_constraintBottom_toTopOf="@+id/descripcion"/>
 
     <EditText
         android:id="@+id/descripcion"
@@ -59,7 +61,8 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/titulo" />
+        app:layout_constraintTop_toBottomOf="@id/titulo"
+        app:layout_constraintBottom_toTopOf="@+id/layoutFecha"/>
 
     <LinearLayout
         android:id="@+id/layoutFecha"
@@ -68,7 +71,8 @@
         android:orientation="horizontal"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/descripcion">
+        app:layout_constraintTop_toBottomOf="@+id/descripcion"
+        app:layout_constraintBottom_toTopOf="@+id/btnGuardar">
 
         <TextView
             android:id="@+id/txtFecha"
@@ -92,7 +96,7 @@
         android:id="@+id/btnGuardar"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="388dp"
+        android:layout_marginBottom="330dp"
         android:paddingStart="32dp"
         android:paddingEnd="32dp"
         android:text="@string/guardar"
